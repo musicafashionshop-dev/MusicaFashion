@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Liên hệ</title>
+<link href="style/default9.css" type="text/css" rel="stylesheet"/>
+</head>
+
+<body>
+	<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+	<div class="center">
+	  <div class="khung1">
+		<div class="contact-box">
+    <p>
+        Chúng tôi mong muốn lắng nghe ý kiến của quý khách. 
+        Vui lòng gửi mọi yêu cầu, thắc mắc theo thông tin bên dưới, 
+        chúng tôi sẽ liên lạc với bạn sớm nhất có thể.
+    </p>
+
+    <form id="contactForm">
+        <div class="form-group">
+            <label>HỌ VÀ TÊN <span>*</span></label>
+            <input type="text" id="name" placeholder="Nhập họ và tên">
+            <div class="error">Vui lòng nhập họ tên</div>
+        </div>
+
+        <div class="form-group">
+            <label>EMAIL <span>*</span></label>
+            <input type="email" id="email" placeholder="Nhập địa chỉ Email">
+            <div class="error">Vui lòng nhập email hợp lệ</div>
+        </div>
+
+        <div class="form-group">
+            <label>ĐIỆN THOẠI <span>*</span></label>
+            <input type="tel" id="phone" placeholder="Nhập số điện thoại" maxlength="10" inputmode="numeric"
+    pattern="[0-9]*" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+			
+            <div class="error">Vui lòng nhập số điện thoại</div>
+        </div>
+
+        <div class="form-group">
+            <label>NỘI DUNG <span>*</span></label>
+            <textarea id="message" placeholder="Nội dung liên hệ"></textarea>
+            <div class="error">Vui lòng nhập nội dung</div>
+        </div>
+
+        <button type="submit" class="gtn">GỬI TIN NHẮN</button>
+    </form>
+</div>
+	<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+    emailjs.init("tU3pE3M8wX3LNUDwV");
+})();
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let isValid = true;
+    const fields = ["name", "email", "phone", "message"];
+
+    fields.forEach(id => {
+        const input = document.getElementById(id);
+        const error = input.nextElementSibling;
+
+        if (input.value.trim() === "") {
+            error.style.display = "block";
+            isValid = false;
+        } else {
+            error.style.display = "none";
+        }
+    });
+
+    if (!isValid) return;
+
+    emailjs.send("service_sxdnufp", "template_af4x63j", {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        message: document.getElementById("message").value
+    }).then(
+        function() {
+            alert("Gửi liên hệ thành công!");
+            document.getElementById("contactForm").reset();
+        },
+        function(error) {
+            alert("Gửi thất bại!");
+            console.log(error);
+        }
+    );
+});
+</script>
+
+		</div>
+	    
+	<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+		
+		<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+</script>
+		
+	</div>
+	</div>
+	</div>
+</body>
+</html>

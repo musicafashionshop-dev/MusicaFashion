@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title> Chính sách Tích điểm - Tiêu điểm</title>
+<link href="style/default4.css" type="text/css" rel="stylesheet"/>
+</head>
+
+<body>
+	<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+	<div class="center">
+	  <div class="khung1">
+		<p class="cstd">CHÍNH SÁCH TÍCH ĐIỂM - TIÊU ĐIỂM</p>
+		<p class="ndd">Nhằm đa dạng các chương trình khuyến mãi để phục vụ khách hàng và tri ân khách hàng thân thiết, Thời trang Musica mang đến</p>
+		<p class="tv">chương trình “Chính sách Tích điểm - Tiêu điểm” với nhiều ưu đãi hấp dẫn.</p>
+		<h4 class="ndud">I. NỘI DUNG ƯU ĐÃI</h4>
+		<p class="kh">- Khách hàng khi mua hàng sẽ được tích lũy điểm trên hệ thống với số tiền: 100.000đ, tương đương 01 điểm.</p>
+        <p class="kh1">- Khách hàng tích lũy đủ 30 điểm tương đương hóa đơn từ 3.000.000đ sẽ được tiêu 30 điểm tương ứng với số tiền 30.000đ.</p>
+		<img src="image/snapedit_1768184866088.jpg" width="600" height="700" class="anh"/>
+		<h4 class="lyad1">II. LƯU Ý ÁP DỤNG</h4>
+		<p class="ly1">- Khách hàng chỉ được tiêu điểm mỗi hóa đơn tối đa 30 điểm/1 lần.</p>
+		<p class="ly2">- Mỗi lần tiêu điểm, Musica sẽ tự động gửi mã OTP về số điện thoại được tiêu điểm.</p>
+		<p class="ly3">- Nếu trong vòng 6 tháng, khách hàng tích lũy không đủ số điểm để tiêu, Musica sẽ tự động hủy số điểm đã tích đó.</p>
+		</div>
+	    
+	<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+		
+		<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+</script>
+	</div>
+	</div>
+	</div>
+</body>
+</html>

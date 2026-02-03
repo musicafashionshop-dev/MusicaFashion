@@ -1,0 +1,334 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Musica Fashion</title>
+<link href="style/default.css" type="text/css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+	<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+	
+<div class="banghieu">
+	<img id="DamImage" src="image/bannernew.jpg" width="1513" height="700">
+
+    <button class="slider-btn left" onclick="prevSlide()">
+        <i class="fa-solid fa-chevron-left"></i>   
+    </button>
+
+    <button class="slider-btn right" onclick="nextSlide()">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="slider-dots">
+        <span class="dot active" onclick="goSlide(0)"></span>
+        <span class="dot" onclick="goSlide(1)"></span>
+        <span class="dot" onclick="goSlide(2)"></span>
+		<span class="dot" onclick="goSlide(3)"></span>
+	</div>
+		
+  <div class="center">
+		<div class="khung1">
+			<h2 class="SPM">SẢN PHẨM MỚI</h2>
+			<div class="gachchan2"></div>
+			<div class="o1">
+			<img src="image/Đầm đỏ xòe 2 bên.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Gấm Đỏ </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham.html">Chi tiết sản phẩm</a></button>
+			</div>
+			<div class="o2">
+			<img src="image/đầm trắng.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Lụa Trắng </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+		    <div class="o3">
+			<img src="image/Đầm xanh.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Ren Xanh Cốm </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+		</div>
+	    <div class="khungtrai">
+		  <img src="image/sale.jpg" width="266" height="597" class="qc"/>
+	  </div>
+		
+        <div class="khungphai">
+	          <p class="tt" align="center"><strong style="font-size: 24px">SALE</strong></p>
+			  <div class="gachchan4"></div>
+			  <img src="image/SALE.gif" width="276" height="550" class="sale"/>
+        </div>
+		<h2 class="SPM">SẢN PHẨM BÁN CHẠY</h2>
+		<div class="gachchan3"></div>
+		<div class="khungduoi">
+			<div class="o1">
+			<img src="image/nhungrose.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Nhung Rose </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1">
+			<img src="image/dammanruou.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Mận Rượu </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o4">
+			<img src="image/Đầm ngắn sexy.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Lụa Đỏ  </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/đầm đỏ dây.jpg" width="250.3" height="350"/>
+			<h5 class="td">Đầm Corset Dây Lụa Đỏ</h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">800,000 đ</h5>
+			   <button class="themgh" type=""><a href="chitietsanpham7.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/damgamman.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Gấm Mận </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">1,000,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="khungduoi">
+			<div class="o1">
+			<img src="image/đầm hồng.jpg" width="250" height="350"/>
+			<h5 class="td">Đầm Corset Lụa Hồng Phấn </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1">
+			<img src="image/damvoanxoe.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Voan Xòe Hồng </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o4">
+			<img src="image/Đầm hồng barbie.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Nhung Hồng </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/hongxoe.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Hồng Xòe Vintage </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/damhongphan.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Hồng Phấn Vintage </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+				
+			<div class="khungduoi">
+			<div class="o1">
+			<img src="image/damgothic.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Đen Gothic </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">850,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1">
+			<img src="image/damdendinhda.jpg" width="250.2" height="350" />
+			<h5 class="td">Đầm Corset Đen Đính Đá </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o4">
+			<img src="image/Đầm chân váy dài.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Đen Trắng Ballet </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">1,000,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/damtrangvoanxoa.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Trắng Voan Xòe </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o3">
+			<img src="image/damtrangdinhda.jpg" width="250.2" height="350"/>
+			<h5 class="td">Đầm Corset Trắng Đính Đá </h5>
+			<div class="gachchano"></div>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+		</div>	
+		</div>
+	</div>
+	<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+	</div>
+	</div>
+	</div>
+<script>
+const slides = [
+	"image/bannernew.jpg",
+    "image/banner1.jpg",
+    "image/banner5.jpg",
+    "image/banner6.jpg"
+];
+
+let currentSlide = 0;
+const heroImage = document.getElementById("DamImage");
+const dots = document.querySelectorAll(".dot");
+
+/* ===== HIỂN THỊ SLIDE ===== */
+function showSlide(index) {
+    if (index < 0) index = slides.length - 1;
+    if (index >= slides.length) index = 0;
+
+    currentSlide = index;
+    heroImage.src = slides[currentSlide];
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[currentSlide].classList.add("active");
+}
+
+/* ===== NEXT / PREV ===== */
+function nextSlide() {
+    showSlide(currentSlide + 1);
+}
+
+function prevSlide() {
+    showSlide(currentSlide - 1);
+}
+
+/* ===== DOT CLICK ===== */
+function goSlide(index) {
+    showSlide(index);
+}
+	
+/* ===== AUTO SLIDER ===== */
+let autoSlide = setInterval(nextSlide, 4000);
+
+/* ===== DỪNG KHI HOVER (GIỐNG SHOP THẬT) ===== */
+const heroLeft = document.querySelector(".banghieu");
+
+heroLeft.addEventListener("mouseenter", () => {
+    clearInterval(autoSlide);
+});
+
+heroLeft.addEventListener("mouseleave", () => {
+    autoSlide = setInterval(nextSlide, 4000);
+});
+	</script>
+		
+<!-- BACK TO TOP -->
+<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+		
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+
+</script>
+		
+</body>
+</html>

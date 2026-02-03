@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>ĐĂNG NHẬP</title>
+		<link href="style/defaultdkdn.css" type="text/css" rel="stylesheet">
+ 
+</head>
+
+<body>
+<div class="container">
+<div class="login-box">	
+	<a href="index.html"><img src="image/Logo Musica.png" width="350" height="350" class="logo"></a>
+    <h2>ĐĂNG NHẬP</h2>
+
+    <input type="text" id="username" placeholder="Tên đăng nhập">
+    <input type="password" id="password" placeholder="Mật khẩu">
+	<p class="register">
+            Bạn chưa có tài khoản? <a href="dangky.html">Đăng ký</a>
+        </p>
+    <button onclick="login()">Đăng nhập</button>
+
+    <div class="message" id="message">
+	</div>
+</div>
+</div>
+<script>
+function login() {
+    let userInput = document.getElementById("username").value;
+    let passInput = document.getElementById("password").value;
+    let message = document.getElementById("message");
+
+    // Lấy tài khoản đã đăng ký
+    let storedUser = localStorage.getItem("user");
+
+    if (!storedUser) {
+        message.style.color = "red";
+        message.innerHTML = "Chưa có tài khoản, vui lòng đăng ký!";
+        return;
+    }
+
+    let user = JSON.parse(storedUser);
+
+    if (userInput === user.username && passInput === user.password) {
+        message.style.color = "green";
+        message.innerHTML = "Đăng nhập thành công!";
+        message.style.fontWeight = "bold";
+
+        setTimeout(() => {
+            window.location.href = "home.html";
+        }, 1000);
+    } else {
+        message.style.color = "red";
+        message.innerHTML = "Sai tài khoản hoặc mật khẩu!";
+        message.style.fontWeight = "bold";
+    }
+}
+</script>
+
+</body>
+</html>

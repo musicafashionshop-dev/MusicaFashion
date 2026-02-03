@@ -1,0 +1,393 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Kết quả tìm kiếm</title>
+<link href="style/defaulttk.css" type="text/css" rel="stylesheet"/>
+</head>
+
+<body>
+	<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+	<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+	<div class="center">
+	  <div class="khung1">
+
+	<h2 style="text-align:center; margin:40px 0">
+		KẾT QUẢ TÌM KIẾM
+	</h2>
+		  <div class="chon">
+	<button onclick="locMau('do')" class="themgh">Đầm đỏ</button>
+<button onclick="locMau('trang')" class="themgh">Đầm trắng</button>
+<button onclick="locMau('hong')" class="themgh">Đầm hồng</button>
+<button onclick="locMau('den')" class="themgh">Đầm đen</button>
+		  </div>
+    <div class="khung-scroll">
+	<div class="danhsach-sp">
+	<div id="ketqua" style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center">
+
+		<!-- SẢN PHẨM -->
+		<div class="o1 sanpham" data-mau="do">
+			<img src="image/Đầm đỏ xòe 2 bên.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Gấm Đỏ</h5>
+			<h5 class="gia">700,000 đ</h5>
+			<button class="themgh" type=""><a href="chitietsanpham.html">Chi tiết sản phẩm</a></button>
+		</div>
+
+		<div class="o1 sanpham" data-mau="trang">
+			<img src="image/đầm trắng.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Lụa Trắng</h5>
+			<h5 class="gia">700,000 đ</h5>
+			<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+		</div>
+
+		<div class="o1 sanpham" data-mau="xanh">
+			<img src="image/Đầm xanh.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Ren Xanh Cốm</h5>
+			<h5 class="gia">700,000 đ</h5>
+			<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+		</div>
+		
+		<div class="o1 sanpham" data-mau="do" >
+			<img src="image/nhungrose.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Nhung Rose </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="do" >
+			<img src="image/dammanruou.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Mận Rượu </h5>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="do" >
+			<img src="image/Đầm ngắn sexy.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Lụa Đỏ  </h5>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="do">
+			<img src="image/đầm đỏ dây.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Dây Lụa Đỏ</h5>
+			<h5 class="gia">800,000 đ</h5>
+			   <button class="themgh" type=""><a href="chitietsanpham7.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="do">
+			<img src="image/damgamman.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Gấm Mận </h5>
+			<h5 class="gia">1,000,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham3.html">Chi tiết sản phẩm</a></button>
+			</div>
+		
+		    <div class="o1 sanpham" data-mau="hong">
+			<img src="image/đầm hồng.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Lụa Hồng Phấn </h5>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="hong">
+			<img src="image/damvoanxoe.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Voan Xòe Hồng </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="hong">
+			<img src="image/Đầm hồng barbie.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Nhung Hồng </h5>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="hong">
+			<img src="image/hongxoe.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Hồng Xòe Vintage </h5>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="hong">
+			<img src="image/damhongphan.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Hồng Phấn Vintage </h5>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham2.html">Chi tiết sản phẩm</a></button>
+			</div>
+		
+		    <div class="o1 sanpham" data-mau="den">
+			<img src="image/damgothic.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Đen Gothic </h5>
+			<h5 class="gia">850,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="den">
+			<img src="image/damdendinhda.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Đen Đính Đá </h5>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="den">
+			<img src="image/Đầm chân váy dài.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Đen Trắng Ballet </h5>
+			<h5 class="gia">1,000,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="trang">
+			<img src="image/damtrangvoanxoa.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Trắng Voan Xòe </h5>
+			<h5 class="gia">900,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="trang">
+			<img src="image/damtrangdinhda.jpg" width="250" height="350">
+			<h5 class="td">Đầm Corset Trắng Đính Đá </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham1.html">Chi tiết sản phẩm</a></button>
+			</div>
+		
+		<div class="o1 sanpham" data-mau="den">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_9oirot9oirot9oir.png" width="250" height="350">
+			<h5 class="td">Đầm Sweet Doll Đen </h5>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="den">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_dv5dgddv5dgddv5d.png" width="250" height="350">
+			<h5 class="td">Đầm Sweet Noir 2 Dây </h5>
+			<h5 class="gia">750,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="trang">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_j75xrhj75xrhj75x.png" width="250" height="350">
+			<h5 class="td">Đầm BabyDoll Trắng Ngắn  </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="den">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_fqrvo0fqrvo0fqrv.png" width="250" height="350">
+			<h5 class="td">Đầm Luna Black</h5>
+			<h5 class="gia">700,000 đ</h5>
+			   <button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="xanh">
+			<img src="image/5fb17424-d44d-4cf1-9d69-b35c008ef37b.png" width="250" height="350">
+			<h5 class="td">Đầm MoonGrey </h5>
+			<h5 class="gia">680,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+		
+		    <div class="o1 sanpham" data-mau="trang">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_e2wlr2e2wlr2e2wl.png" width="250" height="350">
+			<h5 class="td">Đầm Marie Doll </h5>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="hong">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_25w8cl25w8cl25w8.png" width="250" height="350">
+			<h5 class="td">Đầm Sweet Rose Doll </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" >
+			<img src="image/ảnh đầm/Gemini_Generated_Image_asdrbyasdrbyasdr.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Cream Doll </h5>
+			<h5 class="gia">600,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_mxoxivmxoxivmxox.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Sweet Teddy </h5>
+			<h5 class="gia">700,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" >
+			<img src="image/ảnh đầm/Gemini_Generated_Image_ls2jrhls2jrhls2j.png" width="250" height="350">
+			<h5 class="td">Đầm Tím Lilac Vintage </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+		
+		    <div class="o1 sanpham">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_wj1yxfwj1yxfwj1y.png" width="250" height="350">
+			<h5 class="td">Đầm Sweet Trễ Vai </h5>
+			<h5 class="gia">600,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="den">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_x8z99x8z99x8z99x.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Midnight Bow </h5>
+			<h5 class="gia">800,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			<div class="o1 sanpham" data-mau="trang">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_pgsjxapgsjxapgsj.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Moonlight Ballet </h5>
+			<h5 class="gia">600,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham" data-mau="den">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_7hk0zd7hk0zd7hk0.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Rebel Doll </h5>
+			<h5 class="gia">700,000 đ</h5>
+			<button class="themgh" type=""><a href="chitietsanpham8.html">Chi tiết sản phẩm</a></button>
+			</div>
+			
+			 <div class="o1 sanpham">
+			<img src="image/ảnh đầm/Gemini_Generated_Image_973mu973mu973mu9.png" width="250" height="350">
+			<h5 class="td">Đầm Corset Dark Mist </h5>
+			<h5 class="gia">650,000 đ</h5>
+				<button class="themgh" type=""><a href="chitietsanpham9.html">Chi tiết sản phẩm</a></button>
+			</div>
+		 
+</div>
+	</div>
+</div>
+	<p id="khongco" style="display:none; text-align:center; font-size:20px">
+		❌ Không tìm thấy sản phẩm phù hợp
+	</p>
+		  
+	  </div>
+	   
+	<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+		
+		<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+<script>
+function boDau(str) {
+	return str.normalize("NFD")
+	.replace(/[\u0300-\u036f]/g, "")
+	.replace(/đ/g, "d")
+	.replace(/Đ/g, "d")
+	.toLowerCase();
+}
+
+const params = new URLSearchParams(window.location.search);
+const keyword = boDau(params.get("q") || "");
+
+const sanphams = document.querySelectorAll(".sanpham");
+let dem = 0;
+
+sanphams.forEach(sp => {
+	let ten = boDau(sp.querySelector(".td").innerText);
+	if (ten.includes(keyword)) {
+		sp.style.display = "block";
+		dem++;
+	} else {
+		sp.style.display = "none";
+	}
+});
+
+if (dem === 0) {
+	document.getElementById("khongco").style.display = "block";
+	
+}
+	const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+function locMau(mau) {
+	const sanPhams = document.querySelectorAll(".sanpham");
+
+	sanPhams.forEach(sp => {
+		if (sp.dataset.mau === mau) {
+			sp.style.display = "block";
+		} else {
+			sp.style.display = "none";
+		}
+	});
+}
+
+</script>
+	</div>
+	</div>
+	</div>
+</body>
+</html>

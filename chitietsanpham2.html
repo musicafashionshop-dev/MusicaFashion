@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chi tiết sản phẩm</title>
+ <link href="style/defaultct2.css" type="text/css" rel="stylesheet"/>
+
+</head>
+<body>
+<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+		
+	<div class="center">
+	  <div class="khung1">
+<div class="product">
+ <img src="image/Đầm xanh.jpg" class="product-img"/>
+    <h2 class="right1">ĐẦM CORSET REN XANH CỐM</h2>
+    <h3 class="price">700.000 đ</h3>
+	
+<div class="mota">	
+	<h3> Mô tả:</h3>
+	<p> Thiết kế corset tôn dáng, chất liệu vải mềm mại, phù hợp đi chơi,
+	  dạo phố hoặc dự tiệc nhẹ. Phong cách nữ tính – hiện đại – sang trọng. </p>
+</div>
+	<!-- MÔ TẢ CHI TIẾT -->
+	<div class="motachitiet">
+	  <p> ✔ Chất liệu: Cotton cao cấp<br>
+			  ✔ Form dáng: Ôm nhẹ, tôn eo<br>
+			  ✔ Màu sắc: Xanh</p>
+			<p>✔ Xuất xứ: Việt Nam<br>
+			  ✔ Phù hợp: Đi chơi, dự tiệc<br>
+	  </p>
+    </div>
+    <button class="add-cart" onclick="openPopup()">Thêm vào giỏ</button>
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3>Chọn phân loại</h3>
+
+        <p>Size</p>
+        <div class="sizes">
+            <button onclick="selectSize(this)">S</button>
+            <button onclick="selectSize(this)">M</button>
+            <button onclick="selectSize(this)">L</button>
+        </div>
+
+        <p>Số lượng</p>
+        <div class="qty">
+            <button onclick="qty(-1)">-</button>
+            <span id="qty">1</span>
+            <button onclick="qty(1)">+</button>
+        </div>
+
+        <button class="confirm" onclick="addToCart()">Xác nhận</button>
+        <button class="close" onclick="closePopup()">Hủy</button>
+    </div>
+</div>
+		  </div>
+	<div class="footer">
+		<a href="#"><img src="image/Logo Musica.png" width="250" height="200" class="logof" /></a>
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+	</div>
+
+<script>
+	let selectedSize = "";
+let quantity = 1;
+
+function openPopup(){
+    document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+
+function selectSize(btn){
+    document.querySelectorAll(".sizes button").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    selectedSize = btn.innerText;
+}
+
+function qty(x){
+    quantity += x;
+    if(quantity < 1) quantity = 1;
+    document.getElementById("qty").innerText = quantity;
+}
+
+function addToCart(){
+    if(selectedSize === ""){
+        alert("Vui lòng chọn size");
+        return;
+    }
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+        name:"ĐẦM CORSET REN XANH CỐM ",
+        price:700000,
+        size:selectedSize,
+        qty:quantity,
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("Đã thêm vào giỏ hàng");
+    window.location="giohang.html";
+}
+</script><script src="product.js"></script>
+	<!-- BACK TO TOP -->
+<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+		const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+</script>
+</body>
+</html>

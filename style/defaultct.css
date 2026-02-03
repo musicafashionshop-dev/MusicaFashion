@@ -1,0 +1,375 @@
+*{margin: auto;}
+.khung{
+	border: solid 0px #000000;
+	width: 1513px;
+	
+}
+.header{
+	height: 100px;
+	background-color:#F3E0A7;
+    border-radius: 10px 10px 0 0;
+}
+.logo{
+	float: left;
+	margin-top: -35px;
+	margin-left: 10px;
+} 
+.timkiem{
+	float:left;
+	height: 30px;
+	width: 600px;
+	margin-left: 240px;
+	margin-top: 33px;
+	border-radius: 20px;
+	border: solid 1px black;
+}
+.dky{
+	float: right;
+	margin-top: 6px;
+	margin-right: 20px;
+}
+.ghang{
+	float: right;
+	margin-top: 4px;
+	margin-right: -40px;
+}
+.menu{
+	background:#B6854B;
+	height:50px;
+	
+}
+.menu ul{
+	list-style-type: none;
+	padding-top:15px;
+	margin-right: 220px;
+}
+.menu ul li{
+	display: inline;
+	padding :17px 50px;
+}
+.menu ul li a:hover{
+	color:black;
+}
+.menu ul li a{
+	text-decoration: none;
+	color: white;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+}
+.menu ul li.last{
+	padding-left: 40px;
+}
+.menu{
+	text-align:center;
+}
+.khung1{
+	width:960px;
+	height: 750px;
+	background-color:white;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+body{
+    font-family:Arial;
+    margin:0;
+}
+
+.product{
+    padding:15px;
+}
+
+.product-img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    color:#ee4d2d;	
+}
+
+.add-cart{
+    width:100%;
+    padding:15px;
+    background:#ee4d2d;
+    color:white;
+    border:none;
+    font-size:16px;
+    position:fixed;
+    bottom:0;
+    left:0;
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:rgba(0,0,0,0.4);
+    height:100%;
+}
+
+.popup-content{
+    background:white;
+    padding:20px;
+    position:absolute;
+    bottom:0;
+    width:100%;
+    border-radius:15px 15px 0 0;
+}
+
+.sizes button{
+    padding:10px;
+    margin:5px;
+}
+
+.sizes .active{
+    background:#B6854B;
+    color:white;
+}
+
+.qty button{
+    width:35px;
+    height:35px;
+}
+
+.confirm{
+    width:100%;
+    padding:15px;
+    background: black;
+    color:white;
+    border:none;
+    margin-top:10px;
+}
+body{
+    font-family:Arial;
+    margin:0;
+}
+
+.product{
+    padding:15px;
+}
+
+.product-img{
+    border-radius:10px;
+	width: 500px;
+	height: 600px;
+	margin-left: -200px;
+	margin-top: 30px;
+
+}
+
+.price{
+    color:#ee4d2d;
+	font-size: 26px;
+	margin-top: -560px;
+	margin-left: 350px;
+}
+.right1{
+	float: right;
+	margin-top: 30px;
+	margin-right: 250px;
+	font-size: 30px;
+	
+}
+.add-cart{
+    width:100%;
+    padding:15px;
+    background:black;
+    color:white;
+    border:none;
+    font-size:16px;
+    position:fixed;
+    bottom:0;
+    left:0;
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:rgba(0,0,0,0.4);
+    height:100%;
+}
+
+.popup-content{
+    background:white;
+    padding:20px;
+    position:absolute;
+    bottom:0;
+    width:100%;
+    border-radius:15px 15px 0 0;
+}
+
+.sizes button{
+    padding:10px;
+    margin:5px;
+}
+
+.sizes .active{
+    background:#B6854B;
+    color:white;
+}
+
+.qty button{
+    width:35px;
+    height:35px;
+}
+
+.confirm{
+    width:100%;
+    padding:15px;
+    background:black;
+    color:white;
+    border:none;
+    margin-top:10px;
+}
+.footer{
+	width: 1513px;
+	height: 450px;
+	background-color:#F3E0A7; 
+}
+.logof{
+margin-top: -50px;
+margin-left: 640px;
+}
+.ft1{
+	float: left;
+	margin-top: 70px;
+	margin-left: 80px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.ft1 ul{
+	list-style-type: none;
+	margin-left: -40px;
+	margin-top: 10px;
+}
+.ft1 ul li{
+	margin-bottom: 3px;
+}
+.gachchan{
+	border-bottom: solid 1px #B6854B;
+	width: 1513px;
+	margin-top: -40px;
+}
+.ft2{
+	float: left;
+	margin-top: 70px;
+	margin-left: 220px;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";}
+.ft2 ul{
+	margin-top: 10px;
+	margin-left: -20px;
+}
+.ft2 li{
+	padding-bottom: 10px;
+}
+.ft2 ul li a{
+	text-decoration: none;
+	color: black;
+}
+.ft2 ul li a:hover{
+	color:red;
+}
+.ft3{
+	float: right;
+	margin-top: 70px;
+	margin-right: 120px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.ft3 ul{
+	margin-top: 10px;
+	margin-left: -20px;
+}
+.ft3 li{
+	padding-bottom: 10px;
+}
+.ft3 ul li a{
+	text-decoration: none;
+	color: black;
+}
+.ft3 ul li a:hover{
+	color:red;
+}
+.gachchan1{
+	border-bottom: solid 1px #B6854B;
+	width: 1513px;
+	margin-top: 280px;
+}
+.BQ{
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	text-align: center;
+	margin-top: 20px;
+}
+.cstd{
+    font-weight: bold;  
+	font-size: 30px;
+	padding-top: 40px;
+	padding-bottom: 20px;
+}
+.ndd{
+	padding-bottom: 7px;
+}
+.cv{
+	padding-bottom: 15px;
+}
+.tv{
+	padding-bottom: 10px;
+}
+.pc{
+	padding-bottom: 10px;
+}
+.kh{
+	padding-bottom: 10px;
+}
+.kh1{
+	padding-bottom: 25px;
+}
+.anh{
+	padding-bottom: 25px;
+}
+.lyad1{
+	padding-bottom: 7px;
+}
+.ly1{
+	padding-bottom: 5px;
+}
+.ly2{
+	padding-bottom: 5px;
+}
+.ly3{
+	padding-bottom: 5px;
+}
+.backToTop {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: black;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  z-index: 999;
+  border: none;
+}
+.mota{
+	line-height:1.7;
+	width: 650px;
+	margin-bottom: 20px;
+	margin-left: 350px;
+	margin-top: 20px;
+	font-size: 20px;
+}
+/* ===== MÔ TẢ CHI TIẾT ===== */
+.motachitiet{
+	margin-top:50px;
+	margin-bottom: 40px;
+	margin-left: 350px;
+	margin-top: 20px;
+	font-size: 20px;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký | Musica Fashion Store</title>
+    	<link href="style/default10.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="login-box">
+
+        <a href="index.html"><img src="image/Logo Musica.png" class="logo" alt="Musica Fashion Store" width="300" height="300"></a>
+
+        <h2>ĐĂNG KÝ</h2>
+
+        <input type="text" id="username" placeholder="Tên đăng nhập">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="diachi" placeholder="Địa chỉ">
+		<input type="tel" id="sdt" placeholder="Số điện thoại" maxlength="10" inputmode="numeric"
+         pattern="[0-9]*" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+        <input type="password" id="password" placeholder="Mật khẩu">
+        <input type="password" id="repassword" placeholder="Nhập lại mật khẩu">
+
+      
+
+     
+
+        <p class="link-text">
+            Đã có tài khoản? <a href="index.html">Đăng nhập</a>  
+	   <button onclick="register()">Đăng ký</button>	
+		<p id="message"></p>
+        </p>
+
+    </div>
+</div>
+
+<script>
+	function register() {
+    let username = document.getElementById("username").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let diachi = document.getElementById("diachi").value.trim();
+    let sdt = document.getElementById("sdt").value.trim();
+    let password = document.getElementById("password").value;
+    let repassword = document.getElementById("repassword").value;
+    let message = document.getElementById("message");
+
+    if (!username || !email || !diachi || !sdt || !password || !repassword) {
+        message.style.color = "red";
+        message.innerHTML = "Vui lòng nhập đầy đủ thông tin!";
+		message.style.fontFamily = "cambria";
+		message.style.fontSize = "18px";
+		message.style.fontWeight = "bold";
+		return;
+    }
+
+    if (password.length < 6) {
+        message.style.color = "red";
+        message.innerHTML = "Mật khẩu phải từ 6 ký tự!";
+				message.style.fontFamily = "cambria";
+			message.style.fontSize = "18px";
+			message.style.fontWeight = "bold";
+        return;
+    }
+
+    if (password !== repassword) {
+        message.style.color = "red";
+        message.innerHTML = "Mật khẩu không khớp!";
+				message.style.fontFamily = "cambria";
+			message.style.fontSize = "18px";
+			message.style.fontWeight = "bold";
+        return;
+    }
+
+    // Lưu tài khoản
+    let user = {
+        username: username,
+        password: password
+    };
+
+    localStorage.setItem("user", JSON.stringify(user));
+
+    message.style.color = "green";
+    message.innerHTML = "Đăng ký thành công!";
+				message.style.fontFamily = "cambria";
+			message.style.fontSize = "18px";
+			message.style.fontWeight = "bold";
+
+    setTimeout(() => {
+        window.location.href = "dangnhap.html";
+    }, 1500);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Chính sách ưu đãi sinh nhật</title>
+<link href="style/default2.css" type="text/css" rel="stylesheet"/>
+</head>
+
+<body>
+	<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+	<div class="center">
+	  <div class="khung1">
+		<p class="cstd">CHÍNH SÁCH ƯU ĐÃI SINH NHẬT</p>
+		<p class="ndd">Như một lời tri ân tới tất cả khách hàng có sinh nhật trong tháng, quý khách hàng khi mua sắm tại Thời trang Musica</p>
+		<p class="ndd">sẽ được hưởng những ưu đãi đặc quyền.</p>
+		
+		<h4 class="ndud">I. NỘI DUNG ƯU ĐÃI</h4>
+		<p class="kh">- Giảm giá 50%/1 sp thuộc SP mới nhất (dành cho khách hàng VIP)</p>
+		<p class="kh">- Giảm giá 30%/1 sp thuộc SP mới nhất(dành cho khách hàng thường)</p>
+        <p class="kh1">Áp dụng cho toàn bộ hệ thống kênh bán hàng Online và Showroom của Musica trên toàn quốc.</p>
+		<img src="image/Screenshot 2026-01-18 215719.png" width="600" height="700" class="anh"/>
+		<img src="image/Screenshot 2026-01-18 220406.png" width="680" height="680" class="anh1"/>
+		<h4 class="lyad1">II. LƯU Ý ÁP DỤNG</h4>
+		<p class="ly1">- Mã Coupon áp dụng với toàn bộ sản phẩm khuyến mại nhỏ hơn 50%</p>
+		<p class="ly2">- Mã Coupon áp dụng với tất cả các ngày trong tháng sinh nhật.</p>
+		<p class="ly3">- Trong 1 năm, khách hàng chỉ được áp dụng mã Coupon sinh nhật một lần duy nhất.</p>
+		</div>
+	    
+	<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+		<!-- BACK TO TOP -->
+<button id="backToTop" class="backToTop">↑</button>
+	
+<!-- SCRIPT -->
+	<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+	const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+</script>
+	</div>
+	</div>
+	</div>
+</body>
+</html>

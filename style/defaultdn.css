@@ -1,0 +1,376 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin: auto;}
+.khung{
+	border: solid 0px #000000;
+	width: 1513px;
+	
+}
+.header{
+	height: 100px;
+	background-color:#F3E0A7;
+    border-radius: 10px 10px 0 0;
+}
+.logo{
+	float: left;
+	margin-top: -35px;
+	margin-left: 10px;
+} 
+.timkiem{
+	float:left;
+	height: 11px;
+	width: 600px;
+	margin-left: 240px;
+	margin-top: 33px;
+	border-radius: 20px;
+	border: solid 1px black;
+}
+.dky{
+	float: right;
+	margin-top: 6px;
+	margin-right: 20px;
+}
+.ghang{
+	float: right;
+	margin-top: 4px;
+	margin-right: -40px;
+}
+.menu{
+	background:#B6854B;
+	height:50px;
+	
+}
+.menu ul{
+	list-style-type: none;
+	padding-top:15px;
+	margin-right: 220px;
+}
+.menu ul li{
+	display: inline;
+	padding :17px 50px;
+}
+.menu ul li a:hover{
+	color:black;
+}
+.menu ul li a{
+	text-decoration: none;
+	color: white;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+}
+.menu ul li.last{
+	padding-left: 40px;
+}
+.menu{
+	text-align:center;
+}
+.khung1{
+	width:960px;
+	height: 730px;
+	background-color:white;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.footer{
+	width: 1513px;
+	height: 450px;
+	background-color:#F3E0A7; 
+}
+.logof{
+margin-top: -50px;
+margin-left: 640px;
+}
+.ft1{
+	float: left;
+	margin-top: 70px;
+	margin-left: 80px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.ft1 ul{
+	list-style-type: none;
+	margin-left: -40px;
+	margin-top: 10px;
+}
+.ft1 ul li{
+	margin-bottom: 3px;
+}
+.gachchan{
+	border-bottom: solid 1px #B6854B;
+	width: 1513px;
+	margin-top: -40px;
+}
+.ft2{
+	float: left;
+	margin-top: 70px;
+	margin-left: 220px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #000000;
+}
+.ft2 ul{
+	margin-top: 10px;
+	margin-left: -20px;
+}
+.ft2 ul li a{
+	text-decoration: none;
+	color: black;
+}
+.ft2 li{
+	padding-bottom: 10px;
+}
+.ft2 ul li a:hover{
+	color:red;
+}
+.ft3{
+	float: right;
+	margin-top: 70px;
+	margin-right: 120px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.ft3 ul{
+	margin-top: 10px;
+	margin-left: -20px;
+}
+.ft3 li{
+	padding-bottom: 10px;
+}
+.ft3 ul li a{
+	text-decoration: none;
+	color: black;
+}
+.ft3 ul li a:hover{
+	color:red;
+}
+.gachchan1{
+	border-bottom: solid 1px #B6854B;
+	width: 1513px;
+	margin-top: 280px;
+}
+.BQ{
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	text-align: center;
+	margin-top: 20px;
+}
+.contact-box {
+            width: 600px;
+            margin: 80px auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.15);
+	        border-radius: 5px;
+        }
+
+        .contact-box p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        label span {
+            color: red;
+        }
+
+        input, textarea {
+            width: 96.5%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+
+        textarea {
+			font-family: sans-serif;
+            height: 120px;
+            resize: none;
+        }
+
+        .gtn {
+            width: 100%;
+            background: #c9964f;
+            color: #fff;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+			border-radius: 10px;
+        }
+
+        .gtn:hover {
+            background: #B17E36;
+        }
+
+        .error {
+            color: red;
+            font-size: 13px;
+            display: none;
+        }
+.backToTop {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: black;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  z-index: 999;
+  border: none;
+}
+.o1{
+	float: left;
+	border: solid 1px black;
+	height:490px;
+	width: 250px;
+	margin-left: 40px;
+	margin-top: 40px;
+	
+}
+.o1 a{
+	text-decoration: none;
+	color: white;
+}
+.o1{
+	overflow: hidden;
+	border-radius: 10px;
+}
+.o1:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.o2{
+	float: left;
+	border: solid 1px black;
+	height:490px;
+	width: 250px;
+	margin-left: 60px;
+	margin-top: 40px;
+}
+.o2 a{
+	text-decoration: none;
+	color: white;
+}
+.o2{
+	overflow: hidden;
+	border-radius: 10px;
+}
+.o2:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.o3{
+	float: right;
+	border: solid 1px black;
+	height:490px;
+	width: 250px;
+	margin-right: 40px;
+	margin-top: 40px;
+}
+.o3 a{
+	text-decoration: none;
+	color: white;
+}
+.o3{
+	overflow: hidden;
+	border-radius: 10px;
+}
+.o3:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.o4{
+	float: left;
+	border: solid 1px black;
+	height:490px;
+	width: 250px;
+	margin-left: 45px;
+	margin-top: 40px;
+}
+.o4 a{
+	text-decoration: none;
+	color: white;
+}
+.o4{
+	overflow: hidden;
+	border-radius: 10px;
+}
+.o4:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.SPM{
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	padding-top: 30px;
+	padding-left: 40px;
+	font-size: 26px;
+}
+.td{
+	text-align: center;
+	padding-top: 10px;
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+.gachchano{
+	border-bottom: solid 1px black ;
+	width: 230px;
+	margin-top: 15px;
+}
+.gia{
+	text-align: center;
+	padding-top: 15px;
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: red;
+}
+.themgh{
+    border: none;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: #B6854B;
+    margin-top: 10px;
+    margin-left: 50px;
+    color: #FFFFFF;
+}
+.gachchan2{
+	border-bottom: solid 1px black;
+	width:880px;
+	margin-top: 10px;
+}
+.xt a{
+	float: right;
+	margin-top: -22.4px;
+	margin-right: 50px;
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	text-decoration: none;
+	color: black;
+}
+.gachchan3{
+	border-bottom: solid 1px black;
+	width:1435px;
+	margin-top: 10px;
+	margin-right: 40px;
+}
+.tt{
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: x-large;
+}
+.gachchan4{
+	border-bottom: solid 1px black;
+	width:235px;
+	margin-top: 10px;
+}
+.khung1{
+	height: 1720px;
+	width: auto;
+}

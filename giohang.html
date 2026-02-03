@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giỏ hàng</title>
+ <link href="style/defaultgh.css" type="text/css" rel="stylesheet"/>
+</head>
+<body>
+<div class="khung">
+	<div class="header">
+		<a href="index.html"><img src="image/Logo Musica.png" width="200" height="160" class="logo"/></a>
+		<input 
+	type="text" 
+	id="searchInput"
+	placeholder="    Tìm kiếm..."
+	class="timkiem"
+/>
+
+		<a href="dangnhap.html"><img src="image/Đăng ký.png" width="120" class="dky"/></a>
+		<a href="giohang.html"><img src="image/Giỏ hàng-01.png" width="126" class="ghang"/></a>
+	</div>
+	<div class="menu">
+		 <ul>
+			 <li><a href="index.html" >TRANG CHỦ</a></li>
+		   <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+		   <li><a href="damnu.html">ĐẦM NỮ</a></li>
+		   <li><a href="lienhe.html">LIÊN HỆ</a></li>
+		   <li><a href="donggopykien.html">ĐÓNG GÓP Ý KIẾN</a></li>
+		 </ul>
+	</div>
+		
+	<div class="center">
+	  <div class="khung1">	  
+<h2 class="giohang">🛒 Giỏ hàng</h2>
+
+<div class="cart-container">
+
+    <!-- CỘT TRÁI -->
+    <div class="cart-left">
+        <div class="cart-header">
+            <input type="checkbox" id="checkAll" onclick="toggleAll(this)">
+            <b>Chọn tất cả</b>
+        </div>
+
+        <div id="cart-list"></div>
+    </div>
+
+    <!-- CỘT PHẢI -->
+    <div class="cart-right">
+        <h3>Thanh toán</h3>
+        <p>Tổng tiền:</p>
+        <h2 id="total">0 đ</h2>
+
+        <button class="buy" onclick="checkout()">Mua hàng</button>
+    </div>
+
+</div>
+</div>
+			<div class="footer">
+		<img src="image/Logo Musica.png" width="250" height="200" class="logof" />
+		<div class="gachchan"></div>
+		<div class="ft1">
+			<h4>Thông tin công ty</h4>
+			<h3>CỬA HÀNG THỜI TRANG NỮ MUSICA</h3>
+			<ul>
+				<li><a>Địa chỉ: Số 123 Đường Trương Công Định,</a></li>
+				<li><a>Phường Vũng Tàu, Thành phố Hồ Chí Minh</a></li>
+				<li><a>Điện thoại: 0398.666.888</a></li>
+				<li><a>Email: musicafashionshop@gmail.com</a></li>
+			</ul>
+		</div>
+		<div class="ft2">
+			<h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachthevip.html">Chính Sách Thẻ VIP</a></li>
+				<li><a href="chinhsachtichdiemvatieudiem.html">Chính Sách Tích Điểm - Tiêu Điểm</a></li>
+				<li><a href="uudaisinhnhat.html">Chính Sách Ưu Đãi Sinh Nhật</a></li>
+			</ul>
+		</div>
+		<div class="ft3">
+			<h3>HỖ TRỢ KHÁCH HÀNG</h3>
+			<ul>
+				<li><a href="chinhsachbaohanh.html">Chính Sách Bảo Hành</a></li>
+				<li><a href="chinhsachdoivatrahang.html">Chính Sách Đổi và Trả Hàng</a></li>
+				<li><a href="chinhsachvanchuyen.html">Chính Sách Vận Chuyển</a></li>
+			</ul>
+		</div>
+		<div class="gachchan1"></div>
+		<h5 class="BQ">© Bản quyền thuộc về Musica Fashion Store</h5>
+		<button id="backToTop" class="backToTop">↑</button>
+	</div>
+	</div>
+<script>
+	const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+	
+	function loadCart(){
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let html = "";
+
+    cart.forEach((item,index)=>{
+        html += `
+        <div class="cart-item">
+            <div class="cart-item-left">
+                <input type="checkbox" class="item-check" checked onchange="updateTotal()">
+
+                <div>
+                    <b>${item.name}</b><br>
+                    Size: ${item.size}<br>
+                    ${item.price.toLocaleString()} đ
+                </div>
+            </div>
+
+            <div class="qty">
+                <button onclick="changeQty(${index},-1)">-</button>
+                ${item.qty}
+                <button onclick="changeQty(${index},1)">+</button>
+                <br>
+             <a href="#" class="xoa3" onclick="removeItem(${index})">Xóa</a>
+
+            </div>
+
+            <div>
+                <b>${(item.price * item.qty).toLocaleString()} đ</b>
+            </div>
+        </div>
+        `;
+    });
+
+    document.getElementById("cart-list").innerHTML = html;
+    updateTotal();
+}
+
+// tính tổng tiền theo checkbox
+function updateTotal(){
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let checks = document.querySelectorAll(".item-check");
+    let total = 0;
+
+    checks.forEach((check,i)=>{
+        if(check.checked){
+            total += cart[i].price * cart[i].qty;
+        }
+    });
+
+    document.getElementById("total").innerText = total.toLocaleString() + " đ";
+}
+
+// chọn tất cả
+function toggleAll(source){
+    let checks = document.querySelectorAll(".item-check");
+    checks.forEach(c => c.checked = source.checked);
+    updateTotal();
+}
+
+// tăng giảm số lượng
+function changeQty(i,delta){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    cart[i].qty += delta;
+    if(cart[i].qty < 1) cart[i].qty = 1;
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadCart();
+}
+
+// xóa sản phẩm
+function removeItem(i){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    cart.splice(i,1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadCart();
+}
+
+// mua hàng
+function checkout(){
+    let total = document.getElementById("total").innerText;
+    if(total === "0 đ"){
+        alert("Vui lòng chọn sản phẩm");
+    }else{
+        alert("🎉 Mua hàng thành công!");
+        localStorage.removeItem("cart");
+        location.reload();
+    }
+}
+	const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keypress", function (e) {
+	if (e.key === "Enter") {
+		let keyword = this.value.trim();
+		if (keyword !== "") {
+			window.location.href = "timkiem.html?q=" + encodeURIComponent(keyword);
+		}
+	}
+});
+</script>
+	
+<script>loadCart();</script>
+</body>
+</html>
